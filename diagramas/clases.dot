@@ -1,0 +1,19 @@
+digraph UML {
+  graph [rankdir=TB, bgcolor="white", nodesep=0.40, ranksep=0.65, pad=0.18, splines=polyline, fontname="DejaVu Sans"];
+  node [shape=record, style="filled", fillcolor="#f3f7fa", color="#40566b", fontname="DejaVu Sans", fontsize=12, margin="0.12,0.07"];
+  edge [color="#40566b", fontname="DejaVu Sans", fontsize=11, arrowsize=0.85];
+  Producto [label="{«abstracta»\nProducto|+ nombre: str\l+ precio: Decimal\l|+ categoria(): str\l}"];
+  ProductoControl [label="{«abstracta»\nProductoControl|+ registro_ica: str\l+ frecuencia_aplicacion: int\l}"];
+  Plagas [label="{ControlPlagas|+ periodo_carencia: int\l|+ categoria(): str\l}"];
+  Fertilizante [label="{ControlFertilizantes|+ fecha_ultima_aplicacion: date\l|+ categoria(): str\l}"];
+  Antibiotico [label="{Antibiotico|+ dosis: Decimal\l+ tipo_animal: str\l|+ categoria(): str\l}"];
+  Factura [label="{Factura|+ fecha: date\l+ productos: tuple[Producto]\l+ valor_total: Decimal\l}"];
+  Cliente [label="{Cliente|- _nombre: str\l- _cedula: str\l- _facturas: list[Factura]\l|+ nombre: str «propiedad»\l+ cedula: str «propiedad»\l+ facturas: tuple «propiedad»\l+ comprar(fecha, productos): Factura\l}"];
+  Producto -> ProductoControl [dir=back, arrowtail=empty];
+  Producto -> Antibiotico [dir=back, arrowtail=empty];
+  ProductoControl -> Plagas [dir=back, arrowtail=empty];
+  ProductoControl -> Fertilizante [dir=back, arrowtail=empty];
+  Factura -> Producto [dir=both, arrowtail=diamond, arrowhead=none, taillabel="0..1", headlabel="1..*", labeldistance=2.0, labelangle=-35, label=" contiene "];
+  Cliente -> Factura [arrowhead=none, taillabel="0..1", headlabel="0..*", labeldistance=1.4, label=" historial "];
+  {rank=same; ProductoControl; Antibiotico;}
+}

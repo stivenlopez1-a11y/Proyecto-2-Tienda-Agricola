@@ -1,0 +1,11 @@
+digraph Componentes {
+  graph [rankdir=TB, bgcolor="white", pad=0.2, nodesep=0.65, ranksep=0.65, fontname="DejaVu Sans"];
+  node [shape=component, style=filled, fillcolor="#edf4f8", color="#40566b", fontname="DejaVu Sans", fontsize=13, margin="0.23,0.15"];
+  edge [style=dashed, arrowhead=vee, color="#40566b", fontname="DejaVu Sans", fontsize=11];
+  Test [label="«component»\nTest\n────────────\ntest_productos.py\ntest_facturacion.py"];
+  Demo [label="«script»\ndemo.py\nEjemplo y depuración", shape=note, fillcolor="#f8f9fa"];
+  Modelo [label="«component»\nModelo\n────────────\nproducto.py • producto_control.py\ncontrol_plagas.py • control_fertilizantes.py\nantibiotico.py • factura.py • cliente.py\nvalidaciones.py"];
+  Test -> Modelo [label="«use» / import"];
+  Demo -> Modelo [label="«use» / import"];
+  {rank=same; Test; Demo;}
+}

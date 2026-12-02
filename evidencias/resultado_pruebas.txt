@@ -1,0 +1,31 @@
+test_cliente_atributos (test_facturacion.TestFacturacion.test_cliente_atributos) ... ok
+test_cliente_datos_obligatorios (test_facturacion.TestFacturacion.test_cliente_datos_obligatorios) ... ok
+test_cliente_varias_facturas (test_facturacion.TestFacturacion.test_cliente_varias_facturas) ... ok
+test_composicion_independiente (test_facturacion.TestFacturacion.test_composicion_independiente) ... ok
+test_compra_invalida_no_modifica_historial (test_facturacion.TestFacturacion.test_compra_invalida_no_modifica_historial) ... ok
+test_factura_vacia (test_facturacion.TestFacturacion.test_factura_vacia) ... ok
+test_fecha_factura_obligatoria (test_facturacion.TestFacturacion.test_fecha_factura_obligatoria) ... ok
+test_historial_independiente (test_facturacion.TestFacturacion.test_historial_independiente) ... ok
+test_producto_no_permitido (test_facturacion.TestFacturacion.test_producto_no_permitido) ... ok
+test_total_decimal (test_facturacion.TestFacturacion.test_total_decimal) ... ok
+test_total_factura_mixta (test_facturacion.TestFacturacion.test_total_factura_mixta) ... ok
+test_antibiotico_no_es_producto_control (test_productos.TestProductos.test_antibiotico_no_es_producto_control) ... ok
+test_atributos_faltantes (test_productos.TestProductos.test_atributos_faltantes) ... ok
+test_carencia_invalida (test_productos.TestProductos.test_carencia_invalida) ... ok
+test_clases_abstractas (test_productos.TestProductos.test_clases_abstractas) ... ok
+test_dosis_invalidas (test_productos.TestProductos.test_dosis_invalidas) ... ok
+test_dosis_limites (test_productos.TestProductos.test_dosis_limites) ... ok
+test_fecha_aplicacion_obligatoria (test_productos.TestProductos.test_fecha_aplicacion_obligatoria) ... ok
+test_frecuencia_invalida (test_productos.TestProductos.test_frecuencia_invalida) ... ok
+test_herencia_fertilizante (test_productos.TestProductos.test_herencia_fertilizante) ... ok
+test_herencia_plagas (test_productos.TestProductos.test_herencia_plagas) ... ok
+test_ica_obligatorio (test_productos.TestProductos.test_ica_obligatorio) ... ok
+test_nombre_obligatorio (test_productos.TestProductos.test_nombre_obligatorio) ... ok
+test_precio_invalido (test_productos.TestProductos.test_precio_invalido) ... ok
+test_tipo_animal_invalido (test_productos.TestProductos.test_tipo_animal_invalido) ... ok
+test_tipos_animales (test_productos.TestProductos.test_tipos_animales) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.001s
+
+OK
